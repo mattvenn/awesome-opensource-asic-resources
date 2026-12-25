@@ -73,6 +73,7 @@
 
 * [Zero To ASIC course](https://zerotoasiccourse.com/)
 * [VSD VLSI courses on Udemy](https://www.udemy.com/course/vlsi-academy-custom-layout/)
+* [ChipXpert VLSI tutorials](https://chipxpert.in/tutorials/verilog/) - free Verilog, SystemVerilog, UVM and digital-design tutorials with runnable, simulator-verified code examples
 
 ## Articles
 
